@@ -148,10 +148,15 @@ body{
 .section{
     padding: 130px 230px;
 }
+.section-header{
+    text-align: center;
+    max-width: 827px;
+}
 .section-header h2{
     margin-bottom: 50px;
     color: #000;
 }
+
 .about-container{
     text-align: center;
     padding: 131px 156px ;
@@ -184,6 +189,90 @@ body{
     font-size: 20px;
     font-weight: 700;
     
+}
+
+/* ...........About section styles end .................. */
+
+
+/* ...........Feature section styles start .................. */
+
+
+
+.feature_container{
+    text-align: center;
+    min-width: 827px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.feature_cards{
+    display: flex;
+    gap: 50px;
+}
+
+.feature_card{
+    background-color: #fff;
+    padding: 40px 20px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.feature_card:hover{
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.feature_card img{
+    width: 44px;
+    height: 44px;
+}
+
+.feature_card h3{
+    font-size: 20px;
+    font-weight: 700;
+}
+.feature_card p{
+    font-size: 16px;
+}
+
+/* ...........Feature section styles end .................. */
+
+/* ...........Resume section styles start .................. */
+
+#resume{
+    padding-bottom: 113px;
+}
+
+#resume h2{
+    margin-top: 50px;
+    text-align: center;
+    color: #000;
+    
+}
+.resume-content{
+    display: flex;
+    padding-top: 113px;
+    padding-bottom: 50px;
+    gap: 71px;
+}
+.resume-content .edu{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.resume-content .edu hr{
+    margin-bottom: 30px;
+}
+
+.button-center{
+    text-align: center;
 }
 
 
